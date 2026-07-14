@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaPC | Hardware y Gaming</title>
+
+    <!-- SEO -->
+    <meta name="description" content="NovaPC tienda online de hardware, perifericos y componentes para PC Gamer.">
+    <meta name="keywords" content="hardware, pc gamer, ryzen, intel, nvidia, amd, monitor, teclado">
+    <meta name="author" content="Brian">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>NovaPC</h1>
+
+        </div>
+
+        <nav>
+
+            <ul class="menu">
+
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#opiniones">Opiniones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+
+                <li class="carrito-nav">
+                    🛒 <span id="contador-carrito">0</span>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-contenido">
+
+                <h2>Hardware Gamer de Ultima Generacion</h2>
+
+                <p>
+                    Componentes premium para potenciar tu experiencia gaming.
+                </p>
+
+                <a href="#productos" class="btn-principal">
+                    Ver Productos
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTOS -->
+
+        <section id="productos">
+
+            <h2>Productos Destacados</h2>
+
+            <div id="contenedor-productos">
+
+                <!-- Fetch API -->
+
+            </div>
+
+        </section>
+
+        <!-- CARRITO -->
+
+        <section id="carrito">
+
+            <h2>Carrito de Compras</h2>
+
+            <div id="lista-carrito">
+
+            </div>
+
+            <div class="total-box">
+
+                <h3>
+                    Total: $
+                    <span id="total">0</span>
+                </h3>
+
+            </div>
+
+        </section>
+
+        <!-- OPINIONES -->
+
+        <section id="opiniones">
+
+            <h2>Opiniones de Clientes</h2>
+
+            <div class="grid-opiniones">
+
+                <article class="opinion">
+
+                    <h3>Lucas</h3>
+
+                    <p>
+                        Excelente servicio. Mi RTX llego en perfecto estado.
+                    </p>
+
+                </article>
+
+                <article class="opinion">
+
+                    <h3>Sofia</h3>
+
+                    <p>
+                        Muy buenos precios y entrega rapida.
+                    </p>
+
+                </article>
+
+                <article class="opinion">
+
+                    <h3>Martin</h3>
+
+                    <p>
+                        Compre un Ryzen y funciona perfecto.
+                    </p>
+
+                </article>
+
+                <article class="opinion">
+
+                    <h3>Valentina</h3>
+
+                    <p>
+                        Gran variedad de hardware y perifericos.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- VIDEO -->
+
+        <section id="video">
+
+            <h2>League of Legends Gameplay</h2>
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.youtube.com/embed/H54P0mNMK6Q"
+                    title="League of Legends Gameplay"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <form
+                id="formulario"
+                action="https://formspree.io/f/mykoryok"
+                method="POST">
+
+                <label for="nombre">
+                    Nombre
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    required>
+
+                <label for="correo">
+                    Correo Electronico
+                </label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    required>
+
+                <label for="mensaje">
+                    Mensaje
+                </label>
+
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="5"
+                    required>
+                </textarea>
+
+                <button type="submit">
+                    Enviar Mensaje
+                </button>
+
+            </form>
+
+            <p id="mensajeFormulario"></p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 NovaPC | Hardware y Gaming
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
